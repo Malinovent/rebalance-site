@@ -98,11 +98,6 @@ export const fr: Strings = {
         q: "Où sont mes données?",
         a: "D'abord sur ton appareil. Si tu actives la synchronisation, elles sont stockées {syncRegion}. Pas de pubs, pas de traceurs.",
       },
-      { q: "C'est en français?", a: "Oui. Chaque écran fonctionne en français et en anglais." },
-      {
-        q: "Est-ce une application médicale?",
-        a: "Non. C'est un outil de planification, pas un dispositif médical ni un traitement.",
-      },
     ],
   },
   footer: {

@@ -97,8 +97,6 @@ export const en: Strings = {
         q: "Where does my data live?",
         a: "On your device first. If you turn on sync, it's stored {syncRegion}. No ads and no trackers.",
       },
-      { q: "Is it in French?", a: "Yes. Every screen works in French and English." },
-      { q: "Is this a medical app?", a: "No. It's a planning tool, not a medical device or treatment." },
     ],
   },
   footer: {
