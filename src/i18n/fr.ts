@@ -20,7 +20,7 @@ export const fr: Strings = {
     headlineA: "Rééquilibre ta semaine. Fais de la place pour ce qui compte.",
     headlineB: "Une semaine qui ne gruge pas ton repos",
     subline:
-      "Un planificateur de semaine pour les personnes dont le travail gruge tout le reste. Fixe un minimum pour le repos et une limite pour le travail, puis planifie ta semaine en quelques minutes. Pensé en tenant compte du TDAH.",
+      "Un planificateur de semaine pour les personnes dont la semaine leur file entre les doigts. Fixe un minimum pour le repos et une limite pour le travail, puis planifie ta semaine en quelques minutes.",
     buy: "Prix de lancement : {price} $ US une fois",
     openApp: "Essayer l'application Web",
     note: "Le prix de lancement prend fin le 20 décembre. L'application Web dès maintenant, les applications mobiles d'ici le printemps 2027.",
