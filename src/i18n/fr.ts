@@ -91,6 +91,10 @@ export const fr: Strings = {
     title: "Questions",
     items: [
       {
+        q: "Y a-t-il une application?",
+        a: "Oui. {app} est une application Web : ouvre-la dans ton navigateur sur n'importe quel ordinateur ou téléphone, puis ajoute-la à ton écran d'accueil ou à ton bureau pour l'utiliser comme une application, même hors ligne. Connecte-toi avec Pro et ta semaine se synchronise sur tous tes appareils. Les versions App Store et Google Play arrivent d'ici le printemps 2027.",
+      },
+      {
         q: "Que veut dire « à vie »?",
         a: "Pro sur l'application Web, et sur les applications mobiles à leur sortie, tant que {app} existera. La synchronisation est incluse pendant {syncTerm}, tu peux tout exporter en tout temps, et tout changement est annoncé {notice} à l'avance.",
       },

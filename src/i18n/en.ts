@@ -90,6 +90,10 @@ export const en: Strings = {
     title: "Questions",
     items: [
       {
+        q: "Is there an app?",
+        a: "Yes. {app} is a web app: open it in your browser on any computer or phone, then add it to your home screen or desktop to use it like an app, even offline. Sign in with Pro and your week syncs across your devices. App Store and Google Play versions are coming by spring 2027.",
+      },
+      {
         q: 'What does "lifetime" mean?',
         a: "Pro on the web app, and on the phone apps when they launch, for as long as {app} exists. Sync is included for {syncTerm}, you can export everything any time, and any change comes with {notice} notice.",
       },
