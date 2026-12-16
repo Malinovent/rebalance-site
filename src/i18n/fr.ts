@@ -39,7 +39,7 @@ export const fr: Strings = {
   how: {
     title: "Comment ça marche",
     intro:
-      "{app} est un planificateur de semaine qui fonctionne dans ton navigateur, sur ordinateur et sur téléphone. Tu décides combien de temps chaque sphère de ta vie devrait recevoir, tu glisses des blocs dans ta semaine et tu vois d'un coup d'œil si elle tient la route. Pour toutes les personnes dont le travail gruge le repos et les proches : étudiants, parents, travailleurs autonomes, cerveaux bien occupés.",
+      "{app} fonctionne dans ton navigateur, sur ordinateur et sur téléphone. La plupart des planificateurs suivent ce que tu as à faire. {app} garde un œil sur ce que ta semaine laisse pour le repos et les gens que tu aimes, pour que tu voies venir une fin de semaine perdue avant qu'elle arrive, pas après.",
     stepLabel: "Étape",
     steps: [
       {

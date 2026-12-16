@@ -16,14 +16,16 @@
   --hand: "Kalam", "Segoe Print", "Bradley Hand", cursive;
   --mono: "Spline Sans Mono", ui-monospace, monospace;
   /* Life areas in the drawn week: ink colour, then the block fill. */
-  --rest: #7a5590;
-  --rest-bg: #e7ddeb;
-  --people: #4e6e4b;
-  --people-bg: #dce6d8;
-  --work: #4a6489;
-  --work-bg: #dce3ec;
-  --exercise: #a65535;
-  --exercise-bg: #f0ddd4;
+  --rest: #9b4dca;
+  --rest-bg: #ecdcf6;
+  --people: #0ca678;
+  --people-bg: #d2f0e5;
+  --work: #3c6fe8;
+  --work-bg: #dbe5fc;
+  --exercise: #e8643c;
+  --exercise-bg: #fbe0d5;
+  --projects: #d99a14;
+  --projects-bg: #f8e9c4;
   /* The hand-drawn accent (header line, ring and note in the hero). */
   --accent: #a65535;
   --radius: 6px;
@@ -197,10 +199,21 @@ p { margin: 0; }
 .mini-grid .blk { position: absolute; left: 3px; right: 3px; border-radius: 3px; background: var(--card); border: 1px solid var(--ink); }
 .mini-grid .blk.empty { background: transparent; border-color: var(--line); }
 .mini-grid .blk.done { background: var(--ink); }
+/* The How it works cards use the app's own area colours (Malinovent/cadence starters). */
+.bar.rest .fill { background: var(--rest); } .bar.rest .track { background: var(--rest-bg); } .bar.rest .mark { background: var(--rest); }
+.bar.work .fill { background: var(--work); } .bar.work .track { background: var(--work-bg); } .bar.work .mark { background: var(--work); }
+.bar.projects .fill { background: var(--projects); } .bar.projects .track { background: var(--projects-bg); } .bar.projects .range { background: color-mix(in srgb, var(--projects) 28%, transparent); }
+.mini-grid .blk.rest { background: var(--rest-bg); border-color: var(--rest); }
+.mini-grid .blk.people { background: var(--people-bg); border-color: var(--people); }
+.mini-grid .blk.work { background: var(--work-bg); border-color: var(--work); }
+.mini-grid .blk.done.work { background: var(--work); }
+.mini-grid .blk.done.people { background: var(--people); }
 
-.balance-card { background: var(--paper2); border-radius: var(--radius); padding: 12px 14px; margin-top: 8px; }
+.balance-card { background: var(--rest-bg); border-radius: var(--radius); padding: 12px 14px; margin-top: 8px; }
 .balance-title { font-weight: 700; font-size: 15px; }
-.balance-body { font-size: 14px; color: var(--muted); }
+.balance-body { font-size: 14px; color: var(--soft); }
+.balance-card .track { margin: 8px 0; background: var(--line); }
+.balance-card .fill { background: var(--rest); }
 
 /* offer + how you get it */
 .offer-grid { display: grid; grid-template-columns: 1fr; gap: 16px; align-items: stretch; }

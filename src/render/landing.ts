@@ -17,21 +17,22 @@ export function renderLanding(lang: Lang): string {
 
   const bars = `
         <dl class="bars" aria-label="${t(s.how.illustrationLabel)}">
-          <div class="bar"><dt>${t(s.how.areas.rest)}</dt><dd><span class="track"><span class="fill" style="width:55%"></span><span class="mark" style="left:80%"></span></span></dd></div>
-          <div class="bar"><dt>${t(s.how.areas.work)}</dt><dd><span class="track"><span class="fill" style="width:76%"></span><span class="mark" style="left:80%"></span></span></dd></div>
-          <div class="bar"><dt>${t(s.how.areas.projects)}</dt><dd><span class="track"><span class="range" style="left:40%;width:40%"></span><span class="fill" style="width:60%"></span></span></dd></div>
+          <div class="bar rest"><dt>${t(s.how.areas.rest)}</dt><dd><span class="track"><span class="fill" style="width:55%"></span><span class="mark" style="left:80%"></span></span></dd></div>
+          <div class="bar work"><dt>${t(s.how.areas.work)}</dt><dd><span class="track"><span class="fill" style="width:76%"></span><span class="mark" style="left:80%"></span></span></dd></div>
+          <div class="bar projects"><dt>${t(s.how.areas.projects)}</dt><dd><span class="track"><span class="range" style="left:40%;width:40%"></span><span class="fill" style="width:60%"></span></span></dd></div>
         </dl>`;
   const grid = `
         <div class="mini-grid" aria-hidden="true">
-          <span class="col"><i class="blk named" style="top:8%;height:28%"></i></span>
-          <span class="col"><i class="blk named" style="top:6%;height:16%"></i><i class="blk empty" style="top:28%;height:22%"></i></span>
-          <span class="col"><i class="blk done" style="top:8%;height:34%"></i></span>
-          <span class="col"><i class="blk named" style="top:6%;height:14%"></i></span>
-          <span class="col"><i class="blk named" style="top:8%;height:28%"></i></span>
+          <span class="col"><i class="blk work" style="top:8%;height:28%"></i><i class="blk rest" style="top:76%;height:16%"></i></span>
+          <span class="col"><i class="blk work" style="top:6%;height:16%"></i><i class="blk empty" style="top:28%;height:22%"></i><i class="blk people" style="top:60%;height:22%"></i></span>
+          <span class="col"><i class="blk done work" style="top:8%;height:34%"></i><i class="blk rest" style="top:76%;height:16%"></i></span>
+          <span class="col"><i class="blk work" style="top:6%;height:14%"></i><i class="blk done people" style="top:44%;height:24%"></i></span>
+          <span class="col"><i class="blk work" style="top:8%;height:28%"></i><i class="blk rest" style="top:52%;height:30%"></i></span>
         </div>`;
   const balance = `
         <div class="balance-card">
           <p class="balance-title">${t(s.how.balanceTitle)}</p>
+          <span class="track" aria-hidden="true"><span class="fill" style="width:70%"></span></span>
           <p class="balance-body">${t(s.how.balanceBody)}</p>
         </div>`;
   const extras = [bars, grid, balance];

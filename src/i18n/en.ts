@@ -38,7 +38,7 @@ export const en: Strings = {
   how: {
     title: "How it works",
     intro:
-      "{app} is a weekly planner that runs in your browser, on computer and phone. You decide how much time each part of your life should get, drag blocks into your week, and see at a glance whether the week holds. It's for anyone whose work week keeps eating their rest and their people: students, parents, freelancers, busy brains.",
+      "{app} runs in your browser, on computer and phone. Most planners keep track of what you have to get done. {app} keeps an eye on what your week leaves for rest and the people you love, so you see a lost weekend coming before it happens, not after.",
     stepLabel: "Step",
     steps: [
       {
