@@ -92,7 +92,7 @@ export const fr: Strings = {
     items: [
       {
         q: "Y a-t-il une application?",
-        a: "Oui. {app} est une application Web : ouvre-la dans ton navigateur sur n'importe quel ordinateur ou téléphone, puis ajoute-la à ton écran d'accueil ou à ton bureau pour l'utiliser comme une application, même hors ligne. Connecte-toi avec Pro et ta semaine se synchronise sur tous tes appareils. Les versions App Store et Google Play arrivent d'ici le printemps 2027.",
+        a: "Oui. {app} est une application Web : ouvre-la dans ton navigateur sur n'importe quel ordinateur ou téléphone, puis ajoute-la à ton écran d'accueil ou à ton bureau pour l'utiliser comme une application, même hors ligne. Connecte-toi avec Pro et ta semaine se synchronise sur tous tes appareils. Des versions pour l'App Store et Google Play seront offertes plus tard.",
       },
       {
         q: "Que veut dire « à vie »?",

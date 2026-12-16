@@ -91,7 +91,7 @@ export const en: Strings = {
     items: [
       {
         q: "Is there an app?",
-        a: "Yes. {app} is a web app: open it in your browser on any computer or phone, then add it to your home screen or desktop to use it like an app, even offline. Sign in with Pro and your week syncs across your devices. App Store and Google Play versions are coming by spring 2027.",
+        a: "Yes. {app} is a web app: open it in your browser on any computer or phone, then add it to your home screen or desktop to use it like an app, even offline. Sign in with Pro and your week syncs across your devices. Versions for the App Store and Google Play will be available later.",
       },
       {
         q: 'What does "lifetime" mean?',
