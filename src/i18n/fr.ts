@@ -17,10 +17,10 @@ export const fr: Strings = {
     menu: "Menu",
   },
   hero: {
-    headlineA: "Ton repos a un plancher. Ton travail, un plafond.",
+    headlineA: "Rééquilibre ta semaine. Fais de la place pour ce qui compte.",
     headlineB: "Une semaine qui ne gruge pas ton repos",
     subline:
-      "Un planificateur de semaine pour les personnes dont le travail gruge tout le reste. Pensé en tenant compte du TDAH. Planifie ta semaine en quelques minutes et vois ce qu'elle te laisse.",
+      "Un planificateur de semaine pour les personnes dont le travail gruge tout le reste. Fixe un minimum pour le repos et une limite pour le travail, puis planifie ta semaine en quelques minutes. Pensé en tenant compte du TDAH.",
     buy: "Prix de lancement : {price} $ US une fois",
     openApp: "Essayer l'application Web",
     note: "Le prix de lancement prend fin le 20 décembre. L'application Web dès maintenant, les applications mobiles d'ici le printemps 2027.",

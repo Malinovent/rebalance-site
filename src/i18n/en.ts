@@ -16,10 +16,10 @@ export const en: Strings = {
     menu: "Menu",
   },
   hero: {
-    headlineA: "Your rest gets a floor. Your work gets a ceiling.",
+    headlineA: "Rebalance your week. Make room for what counts.",
     headlineB: "A week that doesn't eat your rest",
     subline:
-      "A weekly planner for people whose work keeps eating everything else. Built with ADHD in mind. Plan the week in a few minutes, and see what it leaves for you.",
+      "A weekly planner for people whose work keeps eating everything else. Set a minimum for rest and a limit for work, then plan the week in a few minutes. Built with ADHD in mind.",
     buy: "Get the early bird, ${price} USD once",
     openApp: "Try the web app",
     note: "The early-bird price ends Dec 20. Web app now, phone apps by spring 2027.",
