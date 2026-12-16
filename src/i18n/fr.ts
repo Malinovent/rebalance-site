@@ -14,24 +14,32 @@ export const fr: Strings = {
     app: "Ouvrir l'application",
     switchLang: "English",
     switchLangLabel: "Read this page in English",
-    earlyUntil: "Prix de lancement jusqu'au 20 décembre",
+    menu: "Menu",
   },
   hero: {
-    eyebrow: "Planificateur de semaine",
-    headlineA: "Un planificateur de semaine pensé pour les cerveaux TDAH",
+    headlineA: "Rééquilibre ta semaine. Fais de la place pour ce qui compte.",
     headlineB: "Une semaine qui ne gruge pas ton repos",
     subline:
-      "Fixe un minimum pour le repos et tes proches, un maximum pour le travail, et planifie ta semaine en quelques minutes.",
-    buy: "Prix de lancement · {price} $ US une fois",
-    openApp: "Ouvrir l'application Web",
-    note: "Le prix de lancement prend fin le 20 décembre 2026. L'application Web dès aujourd'hui, les applications mobiles d'ici le printemps 2027.",
-    clipTitle: "Extrait de 30 secondes de l'application",
-    clipNote: "Muet, hébergé chez nous, filmé sur un téléphone",
+      "Un planificateur de semaine pour les personnes dont la semaine leur file entre les doigts. Fixe un minimum pour le repos et une limite pour le travail, puis planifie ta semaine en quelques minutes.",
+    buy: "Prix de lancement : {price} $ US une fois",
+    openApp: "Essayer l'application Web",
+    note: "Le prix de lancement prend fin le 20 décembre. L'application Web dès maintenant, les applications mobiles en 2027.",
+    maker: "Fait par JP à Montréal.",
+  },
+  week: {
+    title: "Semaine du 14 décembre",
+    hours: "8 h à 22 h",
+    days: ["lun.", "mar.", "mer.", "jeu.", "ven.", "sam.", "dim."],
+    daysShort: ["L", "M", "M", "J", "V", "S", "D"],
+    legend: { rest: "Repos", people: "Proches", work: "Travail", exercise: "Exercice" },
+    note: "Samedi après-midi est encore libre",
+    label:
+      "Une semaine type de 8 h à 22 h : du travail en semaine, un peu de repos chaque jour, du temps avec tes proches mercredi, jeudi, vendredi et la fin de semaine, et de l'exercice mardi et dimanche. Samedi après-midi est encore libre.",
   },
   how: {
     title: "Comment ça marche",
     intro:
-      "{app} est un planificateur de semaine qui fonctionne dans ton navigateur, sur ordinateur et sur téléphone. Tu décides combien de temps chaque sphère de ta vie devrait recevoir, tu glisses des blocs dans ta semaine et tu vois d'un coup d'œil si elle tient la route. Pour toutes les personnes dont le travail gruge le repos et les proches : étudiants, parents, travailleurs autonomes, cerveaux bien occupés.",
+      "{app} fonctionne dans ton navigateur, sur ordinateur et sur téléphone. La plupart des planificateurs suivent ce que tu as à faire. {app} garde un œil sur ce que ta semaine laisse pour le repos et les gens que tu aimes, pour que tu voies venir une fin de semaine perdue avant qu'elle arrive, pas après.",
     stepLabel: "Étape",
     steps: [
       {
@@ -60,7 +68,7 @@ export const fr: Strings = {
     once: "une fois",
     bullets: [
       "Pro à vie sur l'application Web et les applications mobiles",
-      "L'application Web tout de suite; les applications mobiles d'ici le printemps 2027",
+      "L'application Web tout de suite; les applications mobiles en 2027",
       "La synchronisation entre tes appareils pendant {syncTerm}",
       "Exporte tes données en tout temps",
     ],
@@ -83,17 +91,16 @@ export const fr: Strings = {
     title: "Questions",
     items: [
       {
+        q: "Y a-t-il une application?",
+        a: "Oui. {app} est une application Web : ouvre-la dans ton navigateur sur n'importe quel ordinateur ou téléphone, puis ajoute-la à ton écran d'accueil ou à ton bureau pour l'utiliser comme une application, même hors ligne. Connecte-toi avec Pro et ta semaine se synchronise sur tous tes appareils. Des versions pour l'App Store et Google Play arrivent en 2027, et l'achat à vie au prix de lancement les inclut.",
+      },
+      {
         q: "Que veut dire « à vie »?",
         a: "Pro sur l'application Web, et sur les applications mobiles à leur sortie, tant que {app} existera. La synchronisation est incluse pendant {syncTerm}, tu peux tout exporter en tout temps, et tout changement est annoncé {notice} à l'avance.",
       },
       {
         q: "Où sont mes données?",
         a: "D'abord sur ton appareil. Si tu actives la synchronisation, elles sont stockées {syncRegion}. Pas de pubs, pas de traceurs.",
-      },
-      { q: "C'est en français?", a: "Oui. Chaque écran fonctionne en français et en anglais." },
-      {
-        q: "Est-ce une application médicale?",
-        a: "Non. C'est un outil de planification, pas un dispositif médical ni un traitement.",
       },
     ],
   },

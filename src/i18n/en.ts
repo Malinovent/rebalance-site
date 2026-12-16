@@ -13,23 +13,32 @@ export const en: Strings = {
     app: "Open the app",
     switchLang: "Français",
     switchLangLabel: "Lire cette page en français",
-    earlyUntil: "Early bird until Dec 20",
+    menu: "Menu",
   },
   hero: {
-    eyebrow: "A weekly planner",
-    headlineA: "A weekly planner designed for ADHD brains",
+    headlineA: "Rebalance your week. Make room for what counts.",
     headlineB: "A week that doesn't eat your rest",
-    subline: "Set a floor for rest and people, a ceiling for work, and plan your week in minutes.",
-    buy: "Get the early bird · ${price} USD once",
-    openApp: "Open the web app",
-    note: "The early-bird price ends Dec 20, 2026. Web app today, phone apps by spring 2027.",
-    clipTitle: "30-second clip of the app",
-    clipNote: "Muted, self-hosted, recorded on a phone",
+    subline:
+      "A weekly planner for people whose weeks keep getting away from them. Set a minimum for rest and a limit for work, then plan the week in a few minutes.",
+    buy: "Get the early bird, ${price} USD once",
+    openApp: "Try the web app",
+    note: "The early-bird price ends Dec 20. Web app now, phone apps in 2027.",
+    maker: "Made by JP in Montreal.",
+  },
+  week: {
+    title: "Week of Dec 14",
+    hours: "8am to 10pm",
+    days: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    daysShort: ["M", "T", "W", "T", "F", "S", "S"],
+    legend: { rest: "Rest", people: "People", work: "Work", exercise: "Exercise" },
+    note: "Saturday afternoon is still open",
+    label:
+      "A sample week from 8am to 10pm: work on weekdays, a little rest every day, time with people on Wednesday, Thursday, Friday and the weekend, and exercise on Tuesday and Sunday. Saturday afternoon is still open.",
   },
   how: {
     title: "How it works",
     intro:
-      "{app} is a weekly planner that runs in your browser, on computer and phone. You decide how much time each part of your life should get, drag blocks into your week, and see at a glance whether the week holds. It's for anyone whose work week keeps eating their rest and their people: students, parents, freelancers, busy brains.",
+      "{app} runs in your browser, on computer and phone. Most planners keep track of what you have to get done. {app} keeps an eye on what your week leaves for rest and the people you love, so you see a lost weekend coming before it happens, not after.",
     stepLabel: "Step",
     steps: [
       {
@@ -58,7 +67,7 @@ export const en: Strings = {
     once: "once",
     bullets: [
       "Pro for life on the web app and the phone apps",
-      "The web app right away; phone apps by spring 2027",
+      "The web app right away; phone apps in 2027",
       "Sync across your devices for {syncTerm}",
       "Export your data any time",
     ],
@@ -81,6 +90,10 @@ export const en: Strings = {
     title: "Questions",
     items: [
       {
+        q: "Is there an app?",
+        a: "Yes. {app} is a web app: open it in your browser on any computer or phone, then add it to your home screen or desktop to use it like an app, even offline. Sign in with Pro and your week syncs across your devices. Versions for the App Store and Google Play are coming in 2027, and the early-bird lifetime purchase includes them.",
+      },
+      {
         q: 'What does "lifetime" mean?',
         a: "Pro on the web app, and on the phone apps when they launch, for as long as {app} exists. Sync is included for {syncTerm}, you can export everything any time, and any change comes with {notice} notice.",
       },
@@ -88,8 +101,6 @@ export const en: Strings = {
         q: "Where does my data live?",
         a: "On your device first. If you turn on sync, it's stored {syncRegion}. No ads and no trackers.",
       },
-      { q: "Is it in French?", a: "Yes. Every screen works in French and English." },
-      { q: "Is this a medical app?", a: "No. It's a planning tool, not a medical device or treatment." },
     ],
   },
   footer: {

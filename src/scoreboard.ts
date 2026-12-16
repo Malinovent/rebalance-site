@@ -1,6 +1,8 @@
 // JP's private scoreboard (/scoreboard/, not linked, noindex). The access code is the
 // SCOREBOARD_TOKEN secret; it is kept in this device's localStorage after the first use.
 import "@fontsource-variable/fraunces/opsz.css";
+import "@fontsource/atkinson-hyperlegible/latin-400.css";
+import "@fontsource/atkinson-hyperlegible/latin-700.css";
 import "@fontsource/spline-sans-mono/latin-400.css";
 import "./styles.css";
 import type { Scoreboard } from "../supabase/functions/_shared/scoreboard.ts";

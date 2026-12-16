@@ -22,7 +22,7 @@ export const legalFr: LegalStrings = {
             "Le prix de lancement coûte {price} $ US une seule fois, plus les taxes applicables. Il est offert jusqu'au 20 décembre 2026. Il comprend :",
             [
               "Pro à vie sur l'application Web, dès l'achat",
-              "Pro à vie sur les applications iPhone et Android, à leur sortie, prévue d'ici le printemps 2027",
+              "Pro à vie sur les applications iPhone et Android, à leur sortie, prévue en 2027",
               "La synchronisation entre tes appareils pendant {syncTerm}",
               "L'exportation de tes données en tout temps",
             ],
