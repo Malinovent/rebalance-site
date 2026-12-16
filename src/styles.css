@@ -180,6 +180,7 @@ p { margin: 0; }
 .card { background: var(--card); border: 1px solid var(--ink); border-radius: 10px; padding: 24px; }
 
 /* how it works */
+.band .lead + .steps { margin-top: 28px; }
 .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 16px; }
 .step { display: flex; flex-direction: column; gap: 10px; }
 .step h3 { font-size: 21px; line-height: 1.25; }
@@ -239,6 +240,7 @@ p { margin: 0; }
 
 @media (min-width: 760px) {
   .steps { grid-template-columns: repeat(3, 1fr); }
+  .band .lead + .steps { margin-top: 40px; }
   .offer-grid { grid-template-columns: 1.1fr 1fr; }
   .faq-grid { grid-template-columns: 1fr 1fr; }
 }
