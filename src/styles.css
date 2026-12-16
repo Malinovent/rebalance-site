@@ -16,16 +16,16 @@
   --hand: "Kalam", "Segoe Print", "Bradley Hand", cursive;
   --mono: "Spline Sans Mono", ui-monospace, monospace;
   /* Life areas in the drawn week: ink colour, then the block fill. */
-  --rest: #9b4dca;
-  --rest-bg: #ecdcf6;
-  --people: #0ca678;
-  --people-bg: #d2f0e5;
-  --work: #3c6fe8;
-  --work-bg: #dbe5fc;
-  --exercise: #e8643c;
-  --exercise-bg: #fbe0d5;
-  --projects: #d99a14;
-  --projects-bg: #f8e9c4;
+  --rest: #a286c2;
+  --rest-bg: #ece5f4;
+  --people: #7da477;
+  --people-bg: #e2ecdf;
+  --work: #6e93c6;
+  --work-bg: #e0e8f4;
+  --exercise: #d9805e;
+  --exercise-bg: #f7e3da;
+  --projects: #c49c42;
+  --projects-bg: #f3eacf;
   /* The hand-drawn accent (header line, ring and note in the hero). */
   --accent: #a65535;
   --radius: 6px;
@@ -200,7 +200,7 @@ p { margin: 0; }
 .mini-grid .blk { position: absolute; left: 3px; right: 3px; border-radius: 3px; background: var(--card); border: 1px solid var(--ink); }
 .mini-grid .blk.empty { background: transparent; border-color: var(--line); }
 .mini-grid .blk.done { background: var(--ink); }
-/* The How it works cards use the app's own area colours (Malinovent/cadence starters). */
+/* The How it works cards and the drawn week use the app's area colours (Malinovent/cadence, lighter set, Dec 2026). */
 .bar.rest .fill { background: var(--rest); } .bar.rest .track { background: var(--rest-bg); } .bar.rest .mark { background: var(--rest); }
 .bar.work .fill { background: var(--work); } .bar.work .track { background: var(--work-bg); } .bar.work .mark { background: var(--work); }
 .bar.projects .fill { background: var(--projects); } .bar.projects .track { background: var(--projects-bg); } .bar.projects .range { background: color-mix(in srgb, var(--projects) 28%, transparent); }
