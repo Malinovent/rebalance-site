@@ -23,7 +23,7 @@ export const legalEn: LegalStrings = {
             "The early bird costs ${price} USD once, plus applicable taxes. It's offered until December 20, 2026. It includes:",
             [
               "Pro for life on the web app, from the moment you buy",
-              "Pro for life on the iPhone and Android apps when they launch, planned by spring 2027",
+              "Pro for life on the iPhone and Android apps when they launch, planned for 2027",
               "Sync across your devices for {syncTerm}",
               "Export of your data any time",
             ],
