@@ -22,7 +22,7 @@ export const en: Strings = {
       "A weekly planner for people whose weeks keep getting away from them. Set a minimum for rest and a limit for work, then plan the week in a few minutes.",
     buy: "Get the early bird, ${price} USD once",
     openApp: "Try the web app",
-    note: "The early-bird price ends Dec 20. Web app now, phone apps by spring 2027.",
+    note: "The early-bird price ends Dec 20. Web app now, phone apps in 2027.",
     maker: "Made by JP in Montreal.",
   },
   week: {
@@ -67,7 +67,7 @@ export const en: Strings = {
     once: "once",
     bullets: [
       "Pro for life on the web app and the phone apps",
-      "The web app right away; phone apps by spring 2027",
+      "The web app right away; phone apps in 2027",
       "Sync across your devices for {syncTerm}",
       "Export your data any time",
     ],
@@ -91,7 +91,7 @@ export const en: Strings = {
     items: [
       {
         q: "Is there an app?",
-        a: "Yes. {app} is a web app: open it in your browser on any computer or phone, then add it to your home screen or desktop to use it like an app, even offline. Sign in with Pro and your week syncs across your devices. Versions for the App Store and Google Play will be available later, and the early-bird lifetime purchase includes them.",
+        a: "Yes. {app} is a web app: open it in your browser on any computer or phone, then add it to your home screen or desktop to use it like an app, even offline. Sign in with Pro and your week syncs across your devices. Versions for the App Store and Google Play are coming in 2027, and the early-bird lifetime purchase includes them.",
       },
       {
         q: 'What does "lifetime" mean?',

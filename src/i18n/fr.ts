@@ -23,7 +23,7 @@ export const fr: Strings = {
       "Un planificateur de semaine pour les personnes dont la semaine leur file entre les doigts. Fixe un minimum pour le repos et une limite pour le travail, puis planifie ta semaine en quelques minutes.",
     buy: "Prix de lancement : {price} $ US une fois",
     openApp: "Essayer l'application Web",
-    note: "Le prix de lancement prend fin le 20 décembre. L'application Web dès maintenant, les applications mobiles d'ici le printemps 2027.",
+    note: "Le prix de lancement prend fin le 20 décembre. L'application Web dès maintenant, les applications mobiles en 2027.",
     maker: "Fait par JP à Montréal.",
   },
   week: {
@@ -68,7 +68,7 @@ export const fr: Strings = {
     once: "une fois",
     bullets: [
       "Pro à vie sur l'application Web et les applications mobiles",
-      "L'application Web tout de suite; les applications mobiles d'ici le printemps 2027",
+      "L'application Web tout de suite; les applications mobiles en 2027",
       "La synchronisation entre tes appareils pendant {syncTerm}",
       "Exporte tes données en tout temps",
     ],
@@ -92,7 +92,7 @@ export const fr: Strings = {
     items: [
       {
         q: "Y a-t-il une application?",
-        a: "Oui. {app} est une application Web : ouvre-la dans ton navigateur sur n'importe quel ordinateur ou téléphone, puis ajoute-la à ton écran d'accueil ou à ton bureau pour l'utiliser comme une application, même hors ligne. Connecte-toi avec Pro et ta semaine se synchronise sur tous tes appareils. Des versions pour l'App Store et Google Play seront offertes plus tard, et l'achat à vie au prix de lancement les inclut.",
+        a: "Oui. {app} est une application Web : ouvre-la dans ton navigateur sur n'importe quel ordinateur ou téléphone, puis ajoute-la à ton écran d'accueil ou à ton bureau pour l'utiliser comme une application, même hors ligne. Connecte-toi avec Pro et ta semaine se synchronise sur tous tes appareils. Des versions pour l'App Store et Google Play arrivent en 2027, et l'achat à vie au prix de lancement les inclut.",
       },
       {
         q: "Que veut dire « à vie »?",
