@@ -9,17 +9,29 @@ export type Strings = {
   title: string;
   description: string;
   skipToContent: string;
-  nav: { how: string; offer: string; faq: string; app: string; switchLang: string; switchLangLabel: string; earlyUntil: string };
+  nav: { how: string; offer: string; faq: string; app: string; switchLang: string; switchLangLabel: string; menu: string };
   hero: {
-    eyebrow: string;
     headlineA: string;
     headlineB: string;
     subline: string;
     buy: string;
     openApp: string;
     note: string;
-    clipTitle: string;
-    clipNote: string;
+    /** "Made by JP in Montreal." The optional why line and photo are in CONFIG.maker. */
+    maker: string;
+  };
+  /** The drawn sample week in the hero (stands in for a screenshot or clip). */
+  week: {
+    title: string;
+    hours: string;
+    /** Monday first, 7 each. */
+    days: string[];
+    daysShort: string[];
+    legend: { rest: string; people: string; work: string; exercise: string };
+    /** The handwritten note pointing at Saturday afternoon. */
+    note: string;
+    /** What the picture shows, for screen readers. */
+    label: string;
   };
   how: {
     title: string;

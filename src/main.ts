@@ -1,7 +1,8 @@
 // Landing page behaviour on top of the pre-rendered HTML. The page reads fine without it.
 import "@fontsource-variable/fraunces/opsz.css";
-import "@fontsource/spline-sans-mono/latin-400.css";
-import "@fontsource/spline-sans-mono/latin-500.css";
+import "@fontsource/atkinson-hyperlegible/latin-400.css";
+import "@fontsource/atkinson-hyperlegible/latin-700.css";
+import "@fontsource/kalam/latin-400.css";
 import "./styles.css";
 import { CONFIG } from "./config";
 import { functionsBase, sendHit } from "./lib/api";
@@ -9,6 +10,7 @@ import { PADDLE_JS, checkoutOptions, paddleSetup } from "./lib/checkout";
 import { readHeadline } from "./lib/headline";
 import { isLang } from "./lib/lang";
 import { wireLangSwitch } from "./lib/langSwitch";
+import { wireMenu } from "./lib/menu";
 import { SOURCE_KEY, resolveSource } from "./lib/source";
 
 const base = functionsBase(import.meta.env.VITE_SUPABASE_URL);
@@ -37,6 +39,7 @@ try {
 if (!counted) sendHit(base, { page: lang, headline, src });
 
 wireLangSwitch(document, location.search);
+wireMenu(document);
 
 // Buy button → Paddle's overlay checkout. Paddle.js loads on the first click only.
 type PaddleJs = {

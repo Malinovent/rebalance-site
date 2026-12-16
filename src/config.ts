@@ -29,6 +29,12 @@ export const CONFIG = {
   year: 2026,
   /** Full refund on request, no reason and no conditions, within this many days of purchase. */
   refundDays: 30,
+  /**
+   * The "made by" line under the hero. TODO(JP): both stay hidden until filled in.
+   * why: one line in your own words on why you built it (French and English).
+   * photo: a square photo of you, put in public/ (e.g. "/jp.jpg"), shown as a small circle.
+   */
+  maker: { why: { fr: "", en: "" } as { fr: string; en: string }, photo: "" as string },
   /** Date shown as "last updated" on the legal pages. */
   legalUpdated: { fr: "9 novembre 2026", en: "November 9, 2026" },
 } as const;
